@@ -1,0 +1,17 @@
+*{box-sizing:border-box}body{margin:0;background:#1e1e1e;color:#ccc;font:13px 'Segoe UI',Ubuntu,sans-serif;overflow:hidden}
+#app{display:flex;flex-direction:column;height:100vh}#menu{background:#3c3c3c;display:flex;gap:8px;align-items:center;padding:4px 10px}
+.logo{color:#c586c0;font-weight:700;margin-right:12px}button{background:#0e639c;color:#fff;border:0;padding:4px 10px;cursor:pointer}button:hover{background:#1177bb}
+#main{flex:1;display:flex;min-height:0}#act{width:48px;background:#333;display:flex;flex-direction:column;align-items:center;gap:6px;padding-top:8px}
+#act b{font-size:20px;padding:8px;cursor:pointer;opacity:.5;font-weight:400}#act b.on{opacity:1;border-left:2px solid #fff}
+#side{width:260px;background:#252526;overflow:auto}.pn{padding:8px;width:100%}.hid{display:none}
+input{background:#3c3c3c;color:#ccc;border:1px solid #555;padding:4px;width:100%;margin-bottom:6px;outline:none}
+#tree div{padding:2px 4px;cursor:pointer;white-space:nowrap}#tree div:hover{background:#2a2d2e}
+pre{margin:0;font:12px 'Ubuntu Mono',Consolas,monospace;white-space:pre-wrap}
+#center{flex:1;display:flex;flex-direction:column;min-width:0}#tabs{background:#252526;display:flex;overflow-x:auto}
+#tabs span{padding:6px 12px;cursor:pointer;background:#2d2d2d;border-right:1px solid #1e1e1e}#tabs span.on{background:#1e1e1e;border-top:1px solid #007acc}
+#ed{flex:1;min-height:0;overflow:hidden}.cm-editor{height:100%}#term{height:200px;background:#0c0c0c;border-top:1px solid #007acc;display:flex;flex-direction:column;padding:6px;font-family:'Ubuntu Mono',Consolas,monospace}
+#out{flex:1;overflow:auto;color:#ddd}#prompt{display:flex;align-items:center}#ps{color:#4e9a06;margin-right:6px;white-space:nowrap}
+#cmd{border:0;background:transparent;margin:0;font:12px 'Ubuntu Mono',Consolas,monospace}
+#status{background:#007acc;color:#fff;display:flex;gap:18px;padding:2px 12px;font-size:12px}
+#klist div{display:flex;justify-content:space-between;padding:3px 4px;background:#2d2d2d;margin-top:4px;font-family:monospace}
+#klist span{cursor:pointer;color:#f48771}.hint{color:#888;font-size:11px}#status{margin-top:0}#status span:last-child{margin-left:auto}

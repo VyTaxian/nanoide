@@ -1,0 +1,16 @@
+<!doctype html><html><head><meta charset="utf-8"><title>NanoIDE</title><link rel="stylesheet" href="/src/style.css"></head><body>
+<div id="app">
+<div id="menu"><span class="logo">⬢ NanoIDE</span><button id="run">▶ Run (F5)</button><button id="save">💾 Save (Ctrl+S)</button></div>
+<div id="main">
+<div id="act"><b data-p="files" class="on" title="Explorer">🗂</b><b data-p="git" title="Source Control">⑂</b><b data-p="sys" title="Code Stats">📊</b><b data-p="keys" title="API Keys">🔑</b></div>
+<div id="side">
+<div id="files" class="pn"><input id="path" placeholder="Folder path, press Enter"><div id="tree"></div></div>
+<div id="git" class="pn hid"><input id="msg" placeholder="Commit message"><button id="commit">✓ Commit All</button><button id="refresh">⟳ Refresh</button><pre id="gst"></pre></div>
+<div id="sys" class="pn hid"><button id="rstats">⟳ Refresh</button><pre id="code"></pre></div>
+<div id="keys" class="pn hid"><input id="kname" placeholder="NAME (e.g. OPENAI_API_KEY)"><input id="kval" type="password" placeholder="Secret value"><button id="kadd">+ Add key</button><div id="klist"></div><p class="hint">Stored in your OS keychain. Passed to programs you Run/F5 as environment variables.</p></div>
+</div>
+<div id="center"><div id="tabs"></div><div id="ed"></div>
+<div id="term"><pre id="out"></pre><div id="prompt"><span id="ps"></span><input id="cmd" spellcheck="false"></div></div></div>
+</div>
+<div id="status"><span id="br"></span><span id="pos"></span><span id="fs"></span><span id="proj"></span></div>
+</div><script type="module" src="/src/main.js"></script></body></html>
